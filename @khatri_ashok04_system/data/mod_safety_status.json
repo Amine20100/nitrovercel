@@ -1,0 +1,32 @@
+{
+  "9999": {
+    "name": "Drag Only",
+    "status": "safe",
+    "updated_at": 0,
+    "updated_by": null
+  },
+  "9998": {
+    "name": "Antenna Hand",
+    "status": "not",
+    "updated_at": 1783041395.5208197,
+    "updated_by": 8062082047
+  },
+  "9997": {
+    "name": "Magic Bullet",
+    "status": "not_safe",
+    "updated_at": 0,
+    "updated_by": null
+  },
+  "9996": {
+    "name": "Body 90%",
+    "status": "not",
+    "updated_at": 1783041391.0290983,
+    "updated_by": 8062082047
+  },
+  "9995": {
+    "name": "Drag + Antenna",
+    "status": "not",
+    "updated_at": 1783041386.8217309,
+    "updated_by": 8062082047
+  }
+}
